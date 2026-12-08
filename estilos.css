@@ -1,0 +1,100 @@
+/* Estilos básicos - Grupo 1 (sin flexbox ni media queries) */
+
+/* =========================================
+   BASE GENERAL (Ismael)
+   ========================================= */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+  color: #333;
+}
+
+.encabezado {
+  background-color: #1e3a5f;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Contenedor fluido: se adapta al ancho de la pantalla */
+.contenedor {
+  width: 90%;
+  max-width: 900px;
+  margin: 20px auto;
+}
+
+/* Cada caja es la sección de un integrante */
+.caja {
+  background-color: white;
+  border: 1px solid #ccc;
+  padding: 15px;
+  margin-bottom: 15px;
+}
+
+/* Cajas de ejemplo y colores */
+.ejemplo {
+  padding: 10px;
+  margin: 10px 0;
+  border: 2px solid #333;
+}
+
+.rojo { background-color: #f8c4c4; }
+.amarillo { background-color: #fbe8a6; }
+.verde { background-color: #c6efce; }
+.azul { background-color: #cde3f7; }
+
+/* Para que lo que se sale no rompa la pagina */
+.scroll {
+  overflow-x: auto;
+}
+
+.codigo {
+  background-color: #222;
+  color: white;
+  padding: 10px;
+  overflow-x: auto;
+}
+
+.pie {
+  background-color: #1e3a5f;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+
+/* =========================================
+   1. ISABELLA - Concepto y objetivos
+   ========================================= */
+
+
+/* =========================================
+   2. JUAN - Fijo, fluido, responsivo y adaptativo
+   ========================================= */
+
+
+/* =========================================
+   3. MADELIN - Viewport
+   ========================================= */
+
+
+/* =========================================
+   4. NAYELY - Estructuras flexibles
+   ========================================= */
+
+
+/* =========================================
+   5. ISMAEL - Imágenes flexibles
+   ========================================= */
+.flexible {
+  max-width: 100%;
+  height: auto;
+}
+
+.fija {
+  width: 800px;
+}

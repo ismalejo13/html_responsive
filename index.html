@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <!-- VIEWPORT: hace que la pagina use el ancho real del celular -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diseño Responsivo - Grupo 1</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <header class="encabezado">
+        <h1>Diseño Responsivo</h1>
+        <p>Grupo 1 Web</p>
+    </header>
+
+    <main class="contenedor">
+
+        <!-- CONTENEDOR 1: Isabella - Concepto y objetivos -->
+        <section class="caja">
+            <h2>1. Concepto y objetivos</h2>
+            <p>El diseño responsivo hace que una misma página se vea bien en computadora, tablet y celular.</p>
+            <p><b>Objetivos:</b> una sola página para todos los dispositivos, no hacer zoom, no tener barra horizontal y
+                que sea fácil de leer.</p>
+            <div class="ejemplo verde completo">Esta caja mide 100% del ancho: siempre se ajusta a la pantalla.</div>
+        </section>
+
+        <!-- CONTENEDOR 2: Juan - Fijo, fluido, responsivo y adaptativo -->
+        <section class="caja">
+            <h2>2. Diseño fijo, fluido, responsivo y adaptativo</h2>
+            <p><b>Fijo:</b> usa píxeles, no cambia de tamaño.</p>
+            <div class="scroll">
+                <div class="ejemplo rojo fijo">Fijo: width 500px (en celular se sale)</div>
+            </div>
+            <p><b>Fluido:</b> usa porcentajes, se estira sin límite.</p>
+            <div class="ejemplo amarillo fluido">Fluido: width 70%</div>
+            <p><b>Responsivo:</b> porcentajes con límites (max-width).</p>
+            <div class="ejemplo verde responsivo">Responsivo: width 90% y max-width 400px</div>
+            <p><b>Adaptativo:</b> tiene varios diseños fijos (uno para celular, otro para tablet, otro para PC) y el
+                navegador elige uno según la pantalla.</p>
+        </section>
+
+        <!-- CONTENEDOR 3: Madelin - Viewport -->
+        <section class="caja">
+            <h2>3. Concepto de viewport</h2>
+            <p>El viewport es el área visible de la pantalla. Para que la página se vea bien en celular se pone esta
+                etiqueta en el &lt;head&gt;:</p>
+            <pre class="codigo">&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</pre>
+            <p>Sin esta etiqueta el celular muestra la página como en computadora pero muy pequeña.</p>
+            <div class="ejemplo azul mitad">Esta caja mide 50vw (la mitad del viewport)</div>
+            <p>Compare estas dos cajas al cambiar el tamaño de la ventana:</p>
+            <div class="ejemplo amarillo porcentaje">50%: la mitad del contenedor blanco</div>
+            <div class="ejemplo azul mitad">50vw: la mitad de toda la pantalla (viewport)</div>
+        </section>
+
+        <!-- CONTENEDOR 4: Nayely - Estructuras flexibles -->
+        <section class="caja">
+            <h2>4. Estructuras flexibles</h2>
+            <p>Se usan porcentajes en vez de píxeles. Fórmula: (objetivo / contexto) x 100 = %</p>
+            <p>Estas columnas están una al lado de otra y en celular bajan solas:</p>
+            <div class="columna">Columna 1 (30%)</div>
+            <div class="columna">Columna 2 (30%)</div>
+            <div class="columna">Columna 3 (30%)</div>
+        </section>
+
+        <!-- CONTENEDOR 5: Ismael - Imágenes flexibles -->
+        <section class="caja">
+            <h2>5. Imágenes flexibles</h2>
+            <p>Con <b>max-width: 100%</b> y <b>height: auto</b> la imagen se achica sin salirse ni deformarse.</p>
+            <img class="flexible" src="https://picsum.photos/800/300" alt="Imagen de ejemplo flexible">
+            <p>Imagen sin flexibilidad (width 800px, se sale en celular):</p>
+            <div class="scroll">
+                <img class="fija" src="https://picsum.photos/800/300" alt="Imagen de ejemplo fija">
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="pie">
+
+    </footer>
+
+</body>
+
+</html>
