@@ -76,7 +76,9 @@ body {
 /* =========================================
    2. JUAN - Fijo, fluido, responsivo y adaptativo
    ========================================= */
-
+.fijo { width: 500px; }
+.fluido { width: 70%; }
+.responsivo { width: 90%; max-width: 400px; }
 
 /* =========================================
    3. MADELIN - Viewport
