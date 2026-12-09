@@ -83,7 +83,8 @@ body {
 /* =========================================
    3. MADELIN - Viewport
    ========================================= */
-
+.porcentaje { width: 50%; }
+.mitad { width: 50vw; max-width: 100%; }
 
 /* =========================================
    4. NAYELY - Estructuras flexibles
